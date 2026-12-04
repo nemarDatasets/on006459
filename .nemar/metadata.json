@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-DensityvSparsefNIRS_WordColorStroop_Sparse_Anderson_2025",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings collected during a word-color Stroop task using a sparse fNIRS montage. It accompanies a study comparing high-density, multi-distance fNIRS with sparse configurations for detecting task-related brain activity. The data are organized in BIDS format and are mirrored on NEMAR from OpenNeuro.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings collected during a word-color Stroop task using a sparse fNIRS montage. It accompanies a study comparing high-density multidistance fNIRS with sparse fNIRS for detecting brain activity. The data are organized in BIDS format and mirrored on NEMAR from OpenNeuro.",
   "methods_description": "Functional near-infrared spectroscopy data were acquired during a Word-Color Stroop task using both high-density and sparse fNIRS probe configurations. Measurements include multi-distance fNIRS signals capturing hemodynamic responses. This study compares high-density probe arrangements with conventional sparse configurations to evaluate differences in brain activity detection.",
   "license": "CC0",
   "dataset_type": "raw",
@@ -13,7 +13,14 @@
     "Laura Carlton": {
       "orcid": "0009-0008-0337-686X"
     },
-    "Sreekanth Kura": {},
+    "Sreekanth Kura": {
+      "orcid": "0000-0002-8071-3259",
+      "affiliations": [
+        {
+          "name": "Boston University, Neurophotonics Center, Biomedical Engineering, Boston, Massachusetts, United States"
+        }
+      ]
+    },
     "Walker J. O'Brien": {
       "orcid": "0009-0006-0920-3869"
     },
@@ -38,10 +45,13 @@
       "term": "Stroop task"
     },
     {
-      "term": "sparse montage"
+      "term": "sparse fNIRS"
     },
     {
       "term": "high-density fNIRS"
+    },
+    {
+      "term": "cognitive control"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -61,13 +71,18 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.1101/2025.03.12.642917",
-      "identifier_type": "DOI",
+      "identifier": "https://nemar.org/dataset/on006459",
+      "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataset/on006459",
-      "identifier_type": "URL",
+      "identifier": "10.18112/openneuro.ds006459.v1.0.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1117/1.NPh.12.3.035010",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -93,10 +108,11 @@
   ],
   "formats": [
     ".json",
+    ".jsonl",
     ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "27c0ff309a4145d4cdbd3df53a9ca8837fa24c4c8cc48baa349ec4b3e8359534"
+  "source_hash": "22efdc7af2ce9e57e9a935e2072fc72f28010804fcbe556fef2fdf2ced2ed639"
 }
