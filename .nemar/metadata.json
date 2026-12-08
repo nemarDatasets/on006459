@@ -6,6 +6,22 @@
   "methods_description": "Functional near-infrared spectroscopy data were acquired during a Word-Color Stroop task using both high-density and sparse fNIRS probe configurations. Measurements include multi-distance fNIRS signals capturing hemodynamic responses. This study compares high-density probe arrangements with conventional sparse configurations to evaluate differences in brain activity detection.",
   "license": "CC0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "168.2 MB (18 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "27c0ff309a4145d4cdbd3df53a9ca8837fa24c4c8cc48baa349ec4b3e8359534",
   "authors": {
     "Jessica E. Anderson": {
       "orcid": "0000-0002-4549-8717"
@@ -82,21 +98,5 @@
     {
       "funder_name": "Boston University"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "fNIRS Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "sizes": [
-    "168 MB (18 files)"
-  ],
-  "formats": [
-    ".json",
-    ".md",
-    ".snirf",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "27c0ff309a4145d4cdbd3df53a9ca8837fa24c4c8cc48baa349ec4b3e8359534"
+  ]
 }
